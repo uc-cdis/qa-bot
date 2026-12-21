@@ -37,7 +37,7 @@ jobs:
 
   image_build_push:
     name: Build Image and Push
-    uses: uc-cdis/.github/.github/workflows/image_build_push.yaml@master
+    uses: uc-cdis/.github/.github/workflows/image_build_push_native.yaml@master
     with:
       USE_QUAY_ONLY: true
     secrets:
