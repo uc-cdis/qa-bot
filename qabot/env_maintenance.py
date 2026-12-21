@@ -51,6 +51,7 @@ class EnvMaintenance:
                     "deployment",
                     "-n",
                     env_name,
+                    "--timeout=600s",
                 ]
                 msg = f"All services have been rolled on {env_name}. :awesome-face:"
             # Sets commands and messages when one service needs to be restarted
@@ -78,6 +79,7 @@ class EnvMaintenance:
                     f"deployment/{deployment_name}",
                     "-n",
                     env_name,
+                    "--timeout=600s",
                 ]
                 msg = f"The service {service_name} has been rolled on {env_name}. :awesome-face:"
             # Run the commands
@@ -124,6 +126,7 @@ class EnvMaintenance:
                 "deployment",
                 "-n",
                 env_name,
+                "--timeout=600s",
             ]
             result = subprocess.run(command, capture_output=True, text=True, check=True)
             log.info(
